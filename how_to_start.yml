@@ -1,0 +1,15 @@
+# Step 1: Create project folder and add all files above
+mkdir pump_detector
+cd pump_detector
+# (paste each file into the correct location)
+
+# Step 2: Install
+pip install -r requirements.txt
+
+# Step 3: Configure
+cp config.example.json config.json
+# Edit config.json — add at least 1 exchange API key
+
+# Step 4: Run
+python run.py --once    # single scan to test
+python run.py           # continuous scanning

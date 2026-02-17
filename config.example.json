@@ -1,0 +1,65 @@
+{
+  "_INSTRUCTIONS": "Copy this file to config.json and fill in your API keys. All APIs are FREE - just create accounts on each exchange and generate read-only API keys. You do NOT need to deposit money.",
+
+  "exchanges": {
+    "binance": {
+      "api_key": "",
+      "secret": ""
+    },
+    "bybit": {
+      "api_key": "",
+      "secret": ""
+    },
+    "okx": {
+      "api_key": "",
+      "secret": "",
+      "password": ""
+    },
+    "bitget": {
+      "api_key": "",
+      "secret": "",
+      "password": ""
+    },
+    "gate": {
+      "api_key": "",
+      "secret": ""
+    },
+    "mexc": {
+      "api_key": "",
+      "secret": ""
+    }
+  },
+
+  "telegram": {
+    "enabled": true,
+    "bot_token": "",
+    "chat_id": "",
+    "_help": "1) Open Telegram, search @BotFather, send /newbot, follow prompts, get bot_token. 2) Search @userinfobot, send any message, get chat_id. 3) IMPORTANT: Send /start to YOUR bot first."
+  },
+
+  "scanner": {
+    "scan_interval_minutes": 15,
+    "min_futures_exchanges": 1,
+    "alert_score_threshold": 50,
+    "top_results_display": 15,
+    "save_all_snapshots": true
+  },
+
+  "filters": {
+    "skip_stablecoins": true,
+    "skip_top_coins": true,
+    "skip_coins_already_pumped": true,
+    "already_pumped_threshold_pct": 15,
+    "min_oi_usd": 500000,
+    "max_price_change_7d_pct": 20
+  },
+
+  "risk": {
+    "max_portfolio_per_trade_pct": 2,
+    "max_open_positions": 5,
+    "stop_loss_pct": 8,
+    "take_profit_levels_pct": [20, 40, 60],
+    "trailing_stop_pct": 12,
+    "btc_dump_exit_threshold_pct": 5
+  }
+}

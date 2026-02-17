@@ -1,0 +1,647 @@
+2026-02-17 18:48:21 │ INFO     │ scanner │ [1/5] Connecting to exchanges...
+2026-02-17 18:48:22 │ WARNING  │ collector │   ✗ binance futures failed: binance {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-17 18:48:23 │ WARNING  │ collector │   ✗ binance spot failed: binance {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-17 18:48:23 │ ERROR    │ collector │ NO futures exchanges connected! Check your API keys in config.json
+2026-02-17 18:48:23 │ INFO     │ scanner │ [2/5] Initializing database...
+2026-02-17 18:48:24 │ DEBUG    │ database │ Database ready: data\pump_detector.db
+2026-02-17 18:48:24 │ INFO     │ scanner │ [3/5] Building universe...
+2026-02-17 18:48:24 │ INFO     │ universe │ Building token universe from exchange markets...
+2026-02-17 18:48:24 │ INFO     │ universe │ Universe built: 0 tokens on 1+ futures exchanges
+2026-02-17 18:48:24 │ INFO     │ scanner │ [4/5] Setting up signal + scoring engines...
+2026-02-17 18:48:24 │ INFO     │ scanner │ [5/5] Setting up alerts...
+2026-02-17 18:48:24 │ INFO     │ scanner │   ○ Telegram not configured — console-only alerts
+2026-02-17 18:48:24 │ INFO     │ scanner │ System ready.
+
+2026-02-17 18:48:24 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 18:48:24 │ INFO     │ scanner │ SCAN  2026-02-17 13:48:24 UTC   (0 tokens)
+2026-02-17 18:48:24 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 18:48:24 │ INFO     │ scanner │ 
+Scan done: 0 signals, 0 errors
+2026-02-17 19:30:53 │ INFO     │ scanner │ [1/5] Connecting to exchanges...
+2026-02-17 19:31:03 │ INFO     │ collector │   ✓ binance futures connected (715 pairs)
+2026-02-17 19:31:13 │ INFO     │ collector │   ✓ binance spot connected
+2026-02-17 19:31:13 │ INFO     │ scanner │ [2/5] Initializing database...
+2026-02-17 19:31:13 │ DEBUG    │ database │ Database ready: data\pump_detector.db
+2026-02-17 19:31:13 │ INFO     │ scanner │ [3/5] Building universe...
+2026-02-17 19:31:13 │ INFO     │ universe │ Building token universe from exchange markets...
+2026-02-17 19:31:13 │ INFO     │ universe │   binance: 528 qualifying futures pairs
+2026-02-17 19:31:13 │ INFO     │ universe │ Universe built: 528 tokens on 1+ futures exchanges
+2026-02-17 19:31:13 │ INFO     │ scanner │ [4/5] Setting up signal + scoring engines...
+2026-02-17 19:31:13 │ INFO     │ scanner │ [5/5] Setting up alerts...
+2026-02-17 19:31:13 │ INFO     │ scanner │   ○ Telegram not configured — console-only alerts
+2026-02-17 19:31:13 │ INFO     │ scanner │ System ready.
+
+2026-02-17 19:31:13 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 19:31:13 │ INFO     │ scanner │ SCAN  2026-02-17 14:31:13 UTC   (528 tokens)
+2026-02-17 19:31:13 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 19:34:35 │ INFO     │ scanner │ [1/5] Connecting to exchanges...
+2026-02-17 19:34:43 │ INFO     │ collector │   ✓ binance futures connected (715 pairs)
+2026-02-17 19:34:52 │ INFO     │ collector │   ✓ binance spot connected
+2026-02-17 19:34:52 │ INFO     │ scanner │ [2/5] Initializing database...
+2026-02-17 19:34:52 │ DEBUG    │ database │ Database ready: data\pump_detector.db
+2026-02-17 19:34:52 │ INFO     │ scanner │ [3/5] Building universe...
+2026-02-17 19:34:52 │ INFO     │ universe │ Building token universe from exchange markets...
+2026-02-17 19:34:52 │ INFO     │ universe │   binance: 528 qualifying futures pairs
+2026-02-17 19:34:52 │ INFO     │ universe │ Universe built: 528 tokens on 1+ futures exchanges
+2026-02-17 19:34:52 │ INFO     │ scanner │ [4/5] Setting up signal + scoring engines...
+2026-02-17 19:34:52 │ INFO     │ scanner │ [5/5] Setting up alerts...
+2026-02-17 19:34:52 │ INFO     │ scanner │   ○ Telegram not configured — console-only alerts
+2026-02-17 19:34:52 │ INFO     │ scanner │ System ready.
+
+2026-02-17 19:34:52 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 19:34:52 │ INFO     │ scanner │ SCAN  2026-02-17 14:34:52 UTC   (528 tokens)
+2026-02-17 19:34:52 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 19:34:52 │ INFO     │ scanner │ Scanning XMR
+2026-02-17 19:34:56 │ INFO     │ scanner │ Scanning DASH
+2026-02-17 19:34:59 │ INFO     │ scanner │ Scanning ZEC
+2026-02-17 19:35:04 │ INFO     │ scanner │ Scanning XTZ
+2026-02-17 19:35:07 │ INFO     │ scanner │ Scanning ONT
+2026-02-17 19:35:11 │ INFO     │ scanner │ Scanning IOTA
+2026-02-17 19:35:14 │ INFO     │ scanner │ Scanning BAT
+2026-02-17 19:35:18 │ INFO     │ scanner │ Scanning VET
+2026-02-17 19:35:21 │ INFO     │ scanner │ Scanning NEO
+2026-02-17 19:35:25 │ INFO     │ scanner │ Scanning QTUM
+2026-02-17 19:35:28 │ INFO     │ scanner │ Scanning IOST
+2026-02-17 19:35:32 │ INFO     │ scanner │ Scanning THETA
+2026-02-17 19:35:35 │ INFO     │ scanner │ Scanning ALGO
+2026-02-17 19:35:38 │ INFO     │ scanner │ Scanning ZIL
+2026-02-17 19:35:42 │ INFO     │ scanner │ Scanning KNC
+2026-02-17 19:35:45 │ INFO     │ scanner │ Scanning ZRX
+2026-02-17 19:35:49 │ INFO     │ scanner │ Scanning COMP
+2026-02-17 19:35:55 │ INFO     │ scanner │ Scanning KAVA
+2026-02-17 19:35:59 │ INFO     │ scanner │ Scanning BAND
+2026-02-17 19:36:02 │ INFO     │ scanner │ Scanning RLC
+2026-02-17 19:36:06 │ INFO     │ scanner │ Scanning SNX
+2026-02-17 19:36:09 │ INFO     │ scanner │ Scanning YFI
+2026-02-17 19:36:13 │ INFO     │ scanner │ Scanning CRV
+2026-02-17 19:36:16 │ INFO     │ scanner │ Scanning TRB
+2026-02-17 19:36:20 │ INFO     │ scanner │ Scanning RUNE
+2026-02-17 19:36:23 │ INFO     │ scanner │ Scanning SUSHI
+2026-02-17 19:36:27 │ INFO     │ scanner │ Scanning EGLD
+2026-02-17 19:36:30 │ INFO     │ scanner │ Scanning ICX
+2026-02-17 19:36:35 │ INFO     │ scanner │ Scanning STORJ
+2026-02-17 19:36:39 │ INFO     │ scanner │ Scanning ENJ
+2026-02-17 19:36:43 │ INFO     │ scanner │ Scanning KSM
+2026-02-17 19:36:47 │ INFO     │ scanner │ Scanning AAVE
+2026-02-17 19:36:50 │ INFO     │ scanner │ Scanning RSR
+2026-02-17 19:36:54 │ INFO     │ scanner │ Scanning LRC
+2026-02-17 19:36:57 │ INFO     │ scanner │ Scanning BEL
+2026-02-17 19:37:01 │ INFO     │ scanner │ Scanning AXS
+2026-02-17 19:37:04 │ INFO     │ scanner │ Scanning ZEN
+2026-02-17 19:37:07 │ INFO     │ scanner │ Scanning SKL
+2026-02-17 19:37:11 │ INFO     │ scanner │ Scanning GRT
+2026-02-17 19:37:15 │ INFO     │ scanner │ Scanning 1INCH
+2026-02-17 19:37:18 │ INFO     │ scanner │ Scanning CHZ
+2026-02-17 19:37:22 │ INFO     │ scanner │ Scanning SAND
+2026-02-17 19:37:25 │ INFO     │ scanner │ Scanning ANKR
+2026-02-17 19:37:29 │ INFO     │ scanner │ Scanning RVN
+2026-02-17 19:37:32 │ INFO     │ scanner │ Scanning SFP
+2026-02-17 19:37:36 │ INFO     │ scanner │ Scanning COTI
+2026-02-17 19:37:39 │ INFO     │ scanner │ Scanning CHR
+2026-02-17 19:37:43 │ INFO     │ scanner │ Scanning MANA
+2026-02-17 19:37:46 │ INFO     │ scanner │ Scanning ALICE
+2026-02-17 19:37:50 │ INFO     │ scanner │ Scanning ONE
+2026-02-17 19:37:53 │ INFO     │ scanner │ Scanning DENT
+2026-02-17 19:37:57 │ INFO     │ scanner │ Scanning CELR
+2026-02-17 19:38:00 │ INFO     │ scanner │ Scanning HOT
+2026-02-17 19:38:04 │ INFO     │ scanner │ Scanning MTL
+2026-02-17 19:38:07 │ INFO     │ scanner │ Scanning OGN
+2026-02-17 19:38:11 │ INFO     │ scanner │ Scanning 1000SHIB
+2026-02-17 19:38:13 │ INFO     │ scanner │ Scanning GTC
+2026-02-17 19:38:17 │ INFO     │ scanner │ Scanning BTCDOM
+2026-02-17 19:38:19 │ INFO     │ scanner │ Scanning IOTX
+2026-02-17 19:38:23 │ INFO     │ scanner │ Scanning C98
+2026-02-17 19:38:26 │ INFO     │ scanner │ Scanning MASK
+2026-02-17 19:38:30 │ INFO     │ scanner │ Scanning ATA
+2026-02-17 19:38:34 │ INFO     │ scanner │ Scanning DYDX
+2026-02-17 19:38:38 │ INFO     │ scanner │ Scanning 1000XEC
+2026-02-17 19:38:41 │ INFO     │ scanner │ Scanning GALA
+2026-02-17 19:38:45 │ INFO     │ scanner │ Scanning CELO
+2026-02-17 19:38:48 │ INFO     │ scanner │ Scanning AR
+2026-02-17 19:38:52 │ INFO     │ scanner │ Scanning ARPA
+2026-02-17 19:38:56 │ INFO     │ scanner │ Scanning CTSI
+2026-02-17 19:38:59 │ INFO     │ scanner │ Scanning LPT
+2026-02-17 19:39:03 │ INFO     │ scanner │ Scanning ENS
+2026-02-17 19:39:07 │ INFO     │ scanner │ Scanning PEOPLE
+2026-02-17 19:39:10 │ INFO     │ scanner │ Scanning ROSE
+2026-02-17 19:39:16 │ INFO     │ scanner │ Scanning DUSK
+2026-02-17 19:39:20 │ INFO     │ scanner │ Scanning FLOW
+2026-02-17 19:39:23 │ INFO     │ scanner │ Scanning IMX
+2026-02-17 19:39:27 │ INFO     │ scanner │ Scanning API3
+2026-02-17 19:39:31 │ INFO     │ scanner │ Scanning GMT
+2026-02-17 19:39:35 │ INFO     │ scanner │ Scanning APE
+2026-02-17 19:39:39 │ INFO     │ scanner │ Scanning WOO
+2026-02-17 19:39:43 │ INFO     │ scanner │ Scanning JASMY
+2026-02-17 19:39:46 │ INFO     │ scanner │ Scanning OP
+2026-02-17 19:39:50 │ INFO     │ scanner │ Scanning INJ
+2026-02-17 19:39:54 │ INFO     │ scanner │ Scanning STG
+2026-02-17 19:39:57 │ INFO     │ scanner │ Scanning SPELL
+2026-02-17 19:40:01 │ INFO     │ scanner │ Scanning 1000LUNC
+2026-02-17 19:40:04 │ INFO     │ scanner │ Scanning LUNA2
+2026-02-17 19:40:07 │ INFO     │ scanner │ Scanning LDO
+2026-02-17 19:40:11 │ INFO     │ scanner │ Scanning QNT
+2026-02-17 19:40:14 │ INFO     │ scanner │ Scanning FET
+2026-02-17 19:40:19 │ INFO     │ scanner │ Scanning HOOK
+2026-02-17 19:40:23 │ INFO     │ scanner │ Scanning MAGIC
+2026-02-17 19:40:27 │ INFO     │ scanner │ Scanning T
+2026-02-17 19:40:31 │ INFO     │ scanner │ Scanning HIGH
+2026-02-17 19:40:35 │ INFO     │ scanner │ Scanning MINA
+2026-02-17 19:40:39 │ INFO     │ scanner │ Scanning ASTR
+2026-02-17 19:40:43 │ INFO     │ scanner │ Scanning PHB
+2026-02-17 19:40:47 │ INFO     │ scanner │ Scanning GMX
+2026-02-17 19:40:52 │ INFO     │ scanner │ Scanning CFX
+2026-02-17 19:40:56 │ INFO     │ scanner │ Scanning STX
+2026-02-17 19:41:02 │ INFO     │ scanner │ Scanning ACH
+2026-02-17 19:41:07 │ INFO     │ scanner │ Scanning SSV
+2026-02-17 19:41:12 │ INFO     │ scanner │ Scanning CKB
+2026-02-17 19:41:16 │ INFO     │ scanner │ Scanning TRU
+2026-02-17 19:41:21 │ INFO     │ scanner │ Scanning LQTY
+2026-02-17 19:41:26 │ INFO     │ scanner │ Scanning ID
+2026-02-17 19:41:30 │ INFO     │ scanner │ Scanning ARB
+2026-02-17 19:41:35 │ INFO     │ scanner │ Scanning JOE
+2026-02-17 19:41:41 │ INFO     │ scanner │ Scanning TLM
+2026-02-17 19:41:50 │ INFO     │ scanner │ Scanning RDNT
+2026-02-17 19:41:56 │ INFO     │ scanner │ Scanning HFT
+2026-02-17 19:42:05 │ INFO     │ scanner │ Scanning XVS
+2026-02-17 19:42:10 │ INFO     │ scanner │ Scanning BLUR
+2026-02-17 19:42:14 │ INFO     │ scanner │ Scanning EDU
+2026-02-17 19:42:18 │ INFO     │ scanner │ Scanning SUI
+2026-02-17 19:42:23 │ INFO     │ scanner │ Scanning 1000PEPE
+2026-02-17 19:42:26 │ INFO     │ scanner │ Scanning 1000FLOKI
+2026-02-17 19:42:28 │ INFO     │ scanner │ Scanning UMA
+2026-02-17 19:42:33 │ INFO     │ scanner │ Scanning NMR
+2026-02-17 19:42:37 │ INFO     │ scanner │ Scanning MAV
+2026-02-17 19:42:40 │ INFO     │ scanner │ Scanning XVG
+2026-02-17 19:42:44 │ INFO     │ scanner │ Scanning WLD
+2026-02-17 19:42:48 │ INFO     │ scanner │ Scanning PENDLE
+2026-02-17 19:42:52 │ INFO     │ scanner │ Scanning ARKM
+2026-02-17 19:42:56 │ INFO     │ scanner │ Scanning AGLD
+2026-02-17 19:42:59 │ INFO     │ scanner │ Scanning YGG
+2026-02-17 19:43:02 │ INFO     │ scanner │ Scanning DODOX
+2026-02-17 19:43:05 │ INFO     │ scanner │ Scanning BNT
+2026-02-17 19:43:09 │ INFO     │ scanner │ Scanning OXT
+2026-02-17 19:43:12 │ INFO     │ scanner │ Scanning SEI
+2026-02-17 19:43:16 │ INFO     │ scanner │ Scanning CYBER
+2026-02-17 19:43:20 │ INFO     │ scanner │ Scanning ARK
+2026-02-17 19:43:23 │ INFO     │ scanner │ Scanning BICO
+2026-02-17 19:43:27 │ INFO     │ scanner │ Scanning BIGTIME
+2026-02-17 19:43:30 │ INFO     │ scanner │ Scanning WAXP
+2026-02-17 19:43:33 │ INFO     │ scanner │ Scanning BSV
+2026-02-17 19:43:37 │ INFO     │ scanner │ Scanning RIF
+2026-02-17 19:43:41 │ INFO     │ scanner │ Scanning POLYX
+2026-02-17 19:43:45 │ INFO     │ scanner │ Scanning GAS
+2026-02-17 19:43:48 │ INFO     │ scanner │ Scanning POWR
+2026-02-17 19:43:52 │ INFO     │ scanner │ Scanning TIA
+2026-02-17 19:43:57 │ INFO     │ scanner │ Scanning CAKE
+2026-02-17 19:44:00 │ INFO     │ scanner │ Scanning MEME
+2026-02-17 19:44:03 │ INFO     │ scanner │ Scanning TWT
+2026-02-17 19:44:07 │ INFO     │ scanner │ Scanning ORDI
+2026-02-17 19:44:10 │ INFO     │ scanner │ Scanning STEEM
+2026-02-17 19:44:13 │ INFO     │ scanner │ Scanning ILV
+2026-02-17 19:44:17 │ INFO     │ scanner │ Scanning NTRN
+2026-02-17 19:44:20 │ INFO     │ scanner │ Scanning KAS
+2026-02-17 19:44:23 │ INFO     │ scanner │ Scanning BEAMX
+2026-02-17 19:44:26 │ INFO     │ scanner │ Scanning 1000BONK
+2026-02-17 19:44:28 │ INFO     │ scanner │ Scanning PYTH
+2026-02-17 19:44:31 │ INFO     │ scanner │ Scanning SUPER
+2026-02-17 19:44:34 │ INFO     │ scanner │ Scanning USTC
+2026-02-17 19:44:38 │ INFO     │ scanner │ Scanning ONG
+2026-02-17 19:44:41 │ INFO     │ scanner │ Scanning ETHW
+2026-02-17 19:44:43 │ INFO     │ scanner │ Scanning JTO
+2026-02-17 19:44:46 │ INFO     │ scanner │ Scanning 1000SATS
+2026-02-17 19:44:50 │ INFO     │ scanner │ Scanning AUCTION
+2026-02-17 19:44:53 │ INFO     │ scanner │ Scanning 1000RATS
+2026-02-17 19:44:56 │ INFO     │ scanner │ Scanning ACE
+2026-02-17 19:44:59 │ INFO     │ scanner │ Scanning MOVR
+2026-02-17 19:45:02 │ INFO     │ scanner │ Scanning NFP
+2026-02-17 19:45:06 │ INFO     │ scanner │ Scanning AI
+2026-02-17 19:45:10 │ INFO     │ scanner │ Scanning XAI
+2026-02-17 19:45:13 │ INFO     │ scanner │ Scanning WIF
+2026-02-17 19:45:16 │ INFO     │ scanner │ Scanning MANTA
+2026-02-17 19:45:20 │ INFO     │ scanner │ Scanning ONDO
+2026-02-17 19:45:23 │ INFO     │ scanner │ Scanning LSK
+2026-02-17 19:45:26 │ INFO     │ scanner │ Scanning ALT
+2026-02-17 19:45:29 │ INFO     │ scanner │ Scanning JUP
+2026-02-17 19:45:35 │ INFO     │ scanner │ Scanning ZETA
+2026-02-17 19:45:40 │ INFO     │ scanner │ Scanning RONIN
+2026-02-17 19:45:43 │ INFO     │ scanner │ Scanning DYM
+2026-02-17 19:45:46 │ INFO     │ scanner │ Scanning OM
+2026-02-17 19:45:49 │ INFO     │ scanner │ Scanning PIXEL
+2026-02-17 19:45:52 │ INFO     │ scanner │ Scanning STRK
+2026-02-17 19:45:56 │ INFO     │ scanner │ Scanning GLM
+2026-02-17 19:45:59 │ INFO     │ scanner │ Scanning PORTAL
+2026-02-17 19:46:02 │ INFO     │ scanner │ Scanning AXL
+2026-02-17 19:46:05 │ INFO     │ scanner │ Scanning METIS
+2026-02-17 19:46:09 │ INFO     │ scanner │ Scanning AEVO
+2026-02-17 19:46:12 │ INFO     │ scanner │ Scanning VANRY
+2026-02-17 19:46:15 │ INFO     │ scanner │ Scanning BOME
+2026-02-17 19:46:18 │ INFO     │ scanner │ Scanning ETHFI
+2026-02-17 19:46:22 │ INFO     │ scanner │ Scanning ENA
+2026-02-17 19:46:25 │ INFO     │ scanner │ Scanning W
+2026-02-17 19:46:28 │ INFO     │ scanner │ Scanning TNSR
+2026-02-17 19:46:32 │ INFO     │ scanner │ Scanning SAGA
+2026-02-17 19:46:35 │ INFO     │ scanner │ Scanning TAO
+2026-02-17 19:46:38 │ INFO     │ scanner │ Scanning REZ
+2026-02-17 19:46:41 │ INFO     │ scanner │ Scanning BB
+2026-02-17 19:46:44 │ INFO     │ scanner │ Scanning NOT
+2026-02-17 19:46:47 │ INFO     │ scanner │ Scanning TURBO
+2026-02-17 19:46:51 │ INFO     │ scanner │ Scanning IO
+2026-02-17 19:46:54 │ INFO     │ scanner │ Scanning ZK
+2026-02-17 19:46:57 │ INFO     │ scanner │ Scanning MEW
+2026-02-17 19:47:00 │ INFO     │ scanner │ Scanning LISTA
+2026-02-17 19:47:04 │ INFO     │ scanner │ Scanning ZRO
+2026-02-17 19:47:07 │ INFO     │ scanner │ Scanning RENDER
+2026-02-17 19:47:10 │ INFO     │ scanner │ Scanning BANANA
+2026-02-17 19:47:13 │ INFO     │ scanner │ Scanning RARE
+2026-02-17 19:47:17 │ INFO     │ scanner │ Scanning G
+2026-02-17 19:47:20 │ INFO     │ scanner │ Scanning SYN
+2026-02-17 19:47:23 │ INFO     │ scanner │ Scanning SYS
+2026-02-17 19:47:26 │ INFO     │ scanner │ Scanning BRETT
+2026-02-17 19:47:28 │ INFO     │ scanner │ Scanning POPCAT
+2026-02-17 19:47:31 │ INFO     │ scanner │ Scanning SUN
+2026-02-17 19:47:34 │ INFO     │ scanner │ Scanning DOGS
+2026-02-17 19:47:37 │ INFO     │ scanner │ Scanning MBOX
+2026-02-17 19:47:40 │ INFO     │ scanner │ Scanning FLUX
+2026-02-17 19:47:43 │ INFO     │ scanner │ Scanning RPL
+2026-02-17 19:47:46 │ INFO     │ scanner │ Scanning POL
+2026-02-17 19:47:49 │ INFO     │ scanner │ Scanning 1MBABYDOGE
+2026-02-17 19:47:53 │ INFO     │ scanner │ Scanning NEIRO
+2026-02-17 19:47:56 │ INFO     │ scanner │ Scanning FIDA
+2026-02-17 19:47:59 │ INFO     │ scanner │ Scanning FIO
+2026-02-17 19:48:03 │ INFO     │ scanner │ Scanning CATI
+2026-02-17 19:48:06 │ INFO     │ scanner │ Scanning HMSTR
+2026-02-17 19:48:09 │ INFO     │ scanner │ Scanning COS
+2026-02-17 19:48:12 │ INFO     │ scanner │ Scanning EIGEN
+2026-02-17 19:48:16 │ INFO     │ scanner │ Scanning DIA
+2026-02-17 19:48:19 │ INFO     │ scanner │ Scanning 1000CAT
+2026-02-17 19:48:22 │ INFO     │ scanner │ Scanning SCR
+2026-02-17 19:48:25 │ INFO     │ scanner │ Scanning GOAT
+2026-02-17 19:48:27 │ INFO     │ scanner │ Scanning MOODENG
+2026-02-17 19:48:30 │ INFO     │ scanner │ Scanning SAFE
+2026-02-17 19:48:32 │ INFO     │ scanner │ Scanning SANTOS
+2026-02-17 19:48:35 │ INFO     │ scanner │ Scanning COW
+2026-02-17 19:48:39 │ INFO     │ scanner │ Scanning CETUS
+2026-02-17 19:48:42 │ INFO     │ scanner │ Scanning 1000000MOG
+2026-02-17 19:48:44 │ INFO     │ scanner │ Scanning GRASS
+2026-02-17 19:48:46 │ INFO     │ scanner │ Scanning DRIFT
+2026-02-17 19:48:49 │ INFO     │ scanner │ Scanning ACT
+2026-02-17 19:48:52 │ INFO     │ scanner │ Scanning PNUT
+2026-02-17 19:48:55 │ INFO     │ scanner │ Scanning HIPPO
+2026-02-17 19:48:58 │ INFO     │ scanner │ Scanning DEGEN
+2026-02-17 19:49:00 │ INFO     │ scanner │ Scanning BAN
+2026-02-17 19:49:02 │ INFO     │ scanner │ Scanning AKT
+2026-02-17 19:49:05 │ INFO     │ scanner │ Scanning SCRT
+2026-02-17 19:49:08 │ INFO     │ scanner │ Scanning 1000CHEEMS
+2026-02-17 19:49:11 │ INFO     │ scanner │ Scanning 1000WHY
+2026-02-17 19:49:13 │ INFO     │ scanner │ Scanning THE
+2026-02-17 19:49:17 │ INFO     │ scanner │ Scanning MORPHO
+2026-02-17 19:49:20 │ INFO     │ scanner │ Scanning CHILLGUY
+2026-02-17 19:49:22 │ INFO     │ scanner │ Scanning KAIA
+2026-02-17 19:49:25 │ INFO     │ scanner │ Scanning AERO
+2026-02-17 19:49:28 │ INFO     │ scanner │ Scanning ACX
+2026-02-17 19:49:32 │ INFO     │ scanner │ Scanning ORCA
+2026-02-17 19:49:35 │ INFO     │ scanner │ Scanning MOVE
+2026-02-17 19:49:38 │ INFO     │ scanner │ Scanning RAYSOL
+2026-02-17 19:49:40 │ INFO     │ scanner │ Scanning KOMA
+2026-02-17 19:49:43 │ INFO     │ scanner │ Scanning VIRTUAL
+2026-02-17 19:49:46 │ INFO     │ scanner │ Scanning SPX
+2026-02-17 19:49:48 │ INFO     │ scanner │ Scanning ME
+2026-02-17 19:49:51 │ INFO     │ scanner │ Scanning AVA
+2026-02-17 19:49:55 │ INFO     │ scanner │ Scanning DEGO
+2026-02-17 19:49:58 │ INFO     │ scanner │ Scanning VELODROME
+2026-02-17 19:50:01 │ INFO     │ scanner │ Scanning MOCA
+2026-02-17 19:50:04 │ INFO     │ scanner │ Scanning VANA
+2026-02-17 19:50:08 │ INFO     │ scanner │ Scanning PENGU
+2026-02-17 19:50:11 │ INFO     │ scanner │ Scanning LUMIA
+2026-02-17 19:50:14 │ INFO     │ scanner │ Scanning USUAL
+2026-02-17 19:50:17 │ INFO     │ scanner │ Scanning AIXBT
+2026-02-17 19:50:20 │ INFO     │ scanner │ Scanning FARTCOIN
+2026-02-17 19:50:23 │ INFO     │ scanner │ Scanning KMNO
+2026-02-17 19:50:26 │ INFO     │ scanner │ Scanning CGPT
+2026-02-17 19:50:29 │ INFO     │ scanner │ Scanning HIVE
+2026-02-17 19:50:33 │ INFO     │ scanner │ Scanning DEXE
+2026-02-17 19:50:37 │ INFO     │ scanner │ Scanning PHA
+2026-02-17 19:50:40 │ INFO     │ scanner │ Scanning GRIFFAIN
+2026-02-17 19:50:42 │ INFO     │ scanner │ Scanning ZEREBRO
+2026-02-17 19:50:45 │ INFO     │ scanner │ Scanning BIO
+2026-02-17 19:50:48 │ INFO     │ scanner │ Scanning COOKIE
+2026-02-17 19:50:51 │ INFO     │ scanner │ Scanning ALCH
+2026-02-17 19:50:53 │ INFO     │ scanner │ Scanning SWARMS
+2026-02-17 19:50:56 │ INFO     │ scanner │ Scanning SONIC
+2026-02-17 19:50:58 │ INFO     │ scanner │ Scanning D
+2026-02-17 19:51:02 │ INFO     │ scanner │ Scanning PROM
+2026-02-17 19:51:05 │ INFO     │ scanner │ Scanning S
+2026-02-17 19:51:08 │ INFO     │ scanner │ Scanning SOLV
+2026-02-17 19:51:11 │ INFO     │ scanner │ Scanning ARC
+2026-02-17 19:51:13 │ INFO     │ scanner │ Scanning AVAAI
+2026-02-17 19:51:16 │ INFO     │ scanner │ Scanning TRUMP
+2026-02-17 19:51:19 │ INFO     │ scanner │ Scanning MELANIA
+2026-02-17 19:51:21 │ INFO     │ scanner │ Scanning VTHO
+2026-02-17 19:51:24 │ INFO     │ scanner │ Scanning ANIME
+2026-02-17 19:51:28 │ INFO     │ scanner │ Scanning VINE
+2026-02-17 19:51:30 │ INFO     │ scanner │ Scanning PIPPIN
+2026-02-17 19:51:33 │ INFO     │ scanner │ Scanning VVV
+2026-02-17 19:51:35 │ INFO     │ scanner │ Scanning BERA
+2026-02-17 19:51:38 │ INFO     │ scanner │ Scanning TST
+2026-02-17 19:51:42 │ INFO     │ scanner │ Scanning LAYER
+2026-02-17 19:51:45 │ INFO     │ scanner │ Scanning HEI
+2026-02-17 19:51:48 │ INFO     │ scanner │ Scanning B3
+2026-02-17 19:51:50 │ INFO     │ scanner │ Scanning IP
+2026-02-17 19:51:53 │ INFO     │ scanner │ Scanning GPS
+2026-02-17 19:51:56 │ INFO     │ scanner │ Scanning SHELL
+2026-02-17 19:51:59 │ INFO     │ scanner │ Scanning KAITO
+2026-02-17 19:52:03 │ INFO     │ scanner │ Scanning RED
+2026-02-17 19:52:06 │ INFO     │ scanner │ Scanning VIC
+2026-02-17 19:52:09 │ INFO     │ scanner │ Scanning EPIC
+2026-02-17 19:52:12 │ INFO     │ scanner │ Scanning BMT
+2026-02-17 19:52:15 │ INFO     │ scanner │ Scanning MUBARAK
+2026-02-17 19:52:19 │ INFO     │ scanner │ Scanning FORM
+2026-02-17 19:52:22 │ INFO     │ scanner │ Scanning TUT
+2026-02-17 19:52:26 │ INFO     │ scanner │ Scanning BROCCOLI714
+2026-02-17 19:52:29 │ INFO     │ scanner │ Scanning BROCCOLIF3B
+2026-02-17 19:52:32 │ INFO     │ scanner │ Scanning SIREN
+2026-02-17 19:52:34 │ INFO     │ scanner │ Scanning BANANAS31
+2026-02-17 19:52:37 │ INFO     │ scanner │ Scanning BR
+2026-02-17 19:52:40 │ INFO     │ scanner │ Scanning PLUME
+2026-02-17 19:52:43 │ INFO     │ scanner │ Scanning NIL
+2026-02-17 19:52:46 │ INFO     │ scanner │ Scanning PARTI
+2026-02-17 19:52:50 │ INFO     │ scanner │ Scanning JELLYJELLY
+2026-02-17 19:52:52 │ INFO     │ scanner │ Scanning MAVIA
+2026-02-17 19:52:54 │ INFO     │ scanner │ Scanning PAXG
+2026-02-17 19:52:57 │ INFO     │ scanner │ Scanning WAL
+2026-02-17 19:53:01 │ INFO     │ scanner │ Scanning FUN
+2026-02-17 19:53:05 │ INFO     │ scanner │ Scanning MLN
+2026-02-17 19:53:08 │ INFO     │ scanner │ Scanning GUN
+2026-02-17 19:53:11 │ INFO     │ scanner │ Scanning ATH
+2026-02-17 19:53:13 │ INFO     │ scanner │ Scanning BABY
+2026-02-17 19:53:17 │ INFO     │ scanner │ Scanning FORTH
+2026-02-17 19:53:20 │ INFO     │ scanner │ Scanning PROMPT
+2026-02-17 19:53:22 │ INFO     │ scanner │ Scanning STO
+2026-02-17 19:53:26 │ INFO     │ scanner │ Scanning FHE
+2026-02-17 19:53:28 │ INFO     │ scanner │ Scanning KERNEL
+2026-02-17 19:53:32 │ INFO     │ scanner │ Scanning WCT
+2026-02-17 19:53:35 │ INFO     │ scanner │ Scanning INIT
+2026-02-17 19:53:38 │ INFO     │ scanner │ Scanning AERGO
+2026-02-17 19:53:41 │ INFO     │ scanner │ Scanning BANK
+2026-02-17 19:53:44 │ INFO     │ scanner │ Scanning DEEP
+2026-02-17 19:53:47 │ INFO     │ scanner │ Scanning HYPER
+2026-02-17 19:53:51 │ INFO     │ scanner │ Scanning JST
+2026-02-17 19:53:54 │ INFO     │ scanner │ Scanning SIGN
+2026-02-17 19:53:57 │ INFO     │ scanner │ Scanning PUNDIX
+2026-02-17 19:54:00 │ INFO     │ scanner │ Scanning CTK
+2026-02-17 19:54:03 │ INFO     │ scanner │ Scanning AIOT
+2026-02-17 19:54:06 │ INFO     │ scanner │ Scanning DOLO
+2026-02-17 19:54:09 │ INFO     │ scanner │ Scanning HAEDAL
+2026-02-17 19:54:12 │ INFO     │ scanner │ Scanning SXT
+2026-02-17 19:54:16 │ INFO     │ scanner │ Scanning ASR
+2026-02-17 19:54:19 │ INFO     │ scanner │ Scanning ALPINE
+2026-02-17 19:54:22 │ INFO     │ scanner │ Scanning B2
+2026-02-17 19:54:24 │ INFO     │ scanner │ Scanning SYRUP
+2026-02-17 19:54:28 │ INFO     │ scanner │ Scanning DOOD
+2026-02-17 19:54:30 │ INFO     │ scanner │ Scanning OG
+2026-02-17 19:54:33 │ INFO     │ scanner │ Scanning ZKJ
+2026-02-17 19:54:35 │ INFO     │ scanner │ Scanning SKYAI
+2026-02-17 19:54:38 │ INFO     │ scanner │ Scanning NXPC
+2026-02-17 19:54:41 │ INFO     │ scanner │ Scanning CVC
+2026-02-17 19:54:44 │ INFO     │ scanner │ Scanning AGT
+2026-02-17 19:54:46 │ INFO     │ scanner │ Scanning AWE
+2026-02-17 19:54:50 │ INFO     │ scanner │ Scanning B
+2026-02-17 19:54:52 │ INFO     │ scanner │ Scanning SOON
+2026-02-17 19:54:54 │ INFO     │ scanner │ Scanning HUMA
+2026-02-17 19:54:58 │ INFO     │ scanner │ Scanning A
+2026-02-17 19:55:01 │ INFO     │ scanner │ Scanning SOPH
+2026-02-17 19:55:04 │ INFO     │ scanner │ Scanning MERL
+2026-02-17 19:55:06 │ INFO     │ scanner │ Scanning HYPE
+2026-02-17 19:55:09 │ INFO     │ scanner │ Scanning BDXN
+2026-02-17 19:55:11 │ INFO     │ scanner │ Scanning PUFFER
+2026-02-17 19:55:13 │ INFO     │ scanner │ Scanning 1000000BOB
+2026-02-17 19:55:16 │ INFO     │ scanner │ Scanning LA
+2026-02-17 19:55:19 │ INFO     │ scanner │ Scanning HOME
+2026-02-17 19:55:22 │ INFO     │ scanner │ Scanning RESOLV
+2026-02-17 19:55:26 │ INFO     │ scanner │ Scanning TAIKO
+2026-02-17 19:55:28 │ INFO     │ scanner │ Scanning SQD
+2026-02-17 19:55:30 │ INFO     │ scanner │ Scanning PUMPBTC
+2026-02-17 19:55:33 │ INFO     │ scanner │ Scanning SPK
+2026-02-17 19:55:37 │ INFO     │ scanner │ Scanning MYX
+2026-02-17 19:55:39 │ INFO     │ scanner │ Scanning F
+2026-02-17 19:55:42 │ INFO     │ scanner │ Scanning NEWT
+2026-02-17 19:55:46 │ INFO     │ scanner │ Scanning H
+2026-02-17 19:55:48 │ INFO     │ scanner │ Scanning OL
+2026-02-17 19:55:50 │ INFO     │ scanner │ Scanning SAHARA
+2026-02-17 19:55:54 │ INFO     │ scanner │ Scanning ICNT
+2026-02-17 19:55:56 │ INFO     │ scanner │ Scanning BULLA
+2026-02-17 19:55:58 │ INFO     │ scanner │ Scanning IDOL
+2026-02-17 19:56:01 │ INFO     │ scanner │ Scanning M
+2026-02-17 19:56:03 │ INFO     │ scanner │ Scanning PUMP
+2026-02-17 19:56:06 │ INFO     │ scanner │ Scanning CROSS
+2026-02-17 19:56:09 │ INFO     │ scanner │ Scanning AIN
+2026-02-17 19:56:11 │ INFO     │ scanner │ Scanning C
+2026-02-17 19:56:14 │ INFO     │ scanner │ Scanning VELVET
+2026-02-17 19:56:16 │ INFO     │ scanner │ Scanning TAC
+2026-02-17 19:56:19 │ INFO     │ scanner │ Scanning ERA
+2026-02-17 19:56:22 │ INFO     │ scanner │ Scanning TA
+2026-02-17 19:56:24 │ INFO     │ scanner │ Scanning CVX
+2026-02-17 19:56:28 │ INFO     │ scanner │ Scanning SLP
+2026-02-17 19:56:31 │ INFO     │ scanner │ Scanning ZORA
+2026-02-17 19:56:33 │ INFO     │ scanner │ Scanning TAG
+2026-02-17 19:56:36 │ INFO     │ scanner │ Scanning ESPORTS
+2026-02-17 19:56:38 │ INFO     │ scanner │ Scanning TREE
+2026-02-17 19:56:41 │ INFO     │ scanner │ Scanning A2Z
+2026-02-17 19:56:44 │ INFO     │ scanner │ Scanning PLAY
+2026-02-17 19:56:47 │ INFO     │ scanner │ Scanning NAORIS
+2026-02-17 19:56:49 │ INFO     │ scanner │ Scanning TOWNS
+2026-02-17 19:56:52 │ INFO     │ scanner │ Scanning PROVE
+2026-02-17 19:56:56 │ INFO     │ scanner │ Scanning ALL
+2026-02-17 19:56:58 │ INFO     │ scanner │ Scanning IN
+2026-02-17 19:57:00 │ INFO     │ scanner │ Scanning CARV
+2026-02-17 19:57:03 │ INFO     │ scanner │ Scanning AIO
+2026-02-17 19:57:05 │ INFO     │ scanner │ Scanning XNY
+2026-02-17 19:57:07 │ INFO     │ scanner │ Scanning USELESS
+2026-02-17 19:57:10 │ INFO     │ scanner │ Scanning DAM
+2026-02-17 19:57:13 │ INFO     │ scanner │ Scanning SAPIEN
+2026-02-17 19:57:16 │ INFO     │ scanner │ Scanning XPL
+2026-02-17 19:57:20 │ INFO     │ scanner │ Scanning WLFI
+2026-02-17 19:57:23 │ INFO     │ scanner │ Scanning SOMI
+2026-02-17 19:57:27 │ INFO     │ scanner │ Scanning BAS
+2026-02-17 19:57:30 │ INFO     │ scanner │ Scanning BTR
+2026-02-17 19:57:32 │ INFO     │ scanner │ Scanning MITO
+2026-02-17 19:57:35 │ INFO     │ scanner │ Scanning HEMI
+2026-02-17 19:57:39 │ INFO     │ scanner │ Scanning LINEA
+2026-02-17 19:57:42 │ INFO     │ scanner │ Scanning Q
+2026-02-17 19:57:45 │ INFO     │ scanner │ Scanning ARIA
+2026-02-17 19:57:48 │ INFO     │ scanner │ Scanning TAKE
+2026-02-17 19:57:50 │ INFO     │ scanner │ Scanning PTB
+2026-02-17 19:57:53 │ INFO     │ scanner │ Scanning OPEN
+2026-02-17 19:57:56 │ INFO     │ scanner │ Scanning FLOCK
+2026-02-17 19:57:59 │ INFO     │ scanner │ Scanning SKY
+2026-02-17 19:58:03 │ INFO     │ scanner │ Scanning AVNT
+2026-02-17 19:58:06 │ INFO     │ scanner │ Scanning HOLO
+2026-02-17 19:58:10 │ INFO     │ scanner │ Scanning XPIN
+2026-02-17 19:58:12 │ INFO     │ scanner │ Scanning UB
+2026-02-17 19:58:15 │ INFO     │ scanner │ Scanning ZKC
+2026-02-17 19:58:18 │ INFO     │ scanner │ Scanning TOSHI
+2026-02-17 19:58:21 │ INFO     │ scanner │ Scanning STBL
+2026-02-17 19:58:23 │ INFO     │ scanner │ Scanning 0G
+2026-02-17 19:58:26 │ INFO     │ scanner │ Scanning BARD
+2026-02-17 19:58:30 │ INFO     │ scanner │ Scanning ASTER
+2026-02-17 19:58:33 │ INFO     │ scanner │ Scanning TRADOOR
+2026-02-17 19:58:36 │ INFO     │ scanner │ Scanning BLESS
+2026-02-17 19:58:38 │ INFO     │ scanner │ Scanning FLUID
+2026-02-17 19:58:41 │ INFO     │ scanner │ Scanning COAI
+2026-02-17 19:58:44 │ INFO     │ scanner │ Scanning HANA
+2026-02-17 19:58:46 │ INFO     │ scanner │ Scanning MIRA
+2026-02-17 19:58:50 │ INFO     │ scanner │ Scanning AKE
+2026-02-17 19:58:52 │ INFO     │ scanner │ Scanning ORDER
+2026-02-17 19:58:55 │ INFO     │ scanner │ Scanning LIGHT
+2026-02-17 19:58:58 │ INFO     │ scanner │ Scanning XAN
+2026-02-17 19:59:00 │ INFO     │ scanner │ Scanning FF
+2026-02-17 19:59:05 │ INFO     │ scanner │ Scanning VFY
+2026-02-17 19:59:07 │ INFO     │ scanner │ Scanning EDEN
+2026-02-17 19:59:11 │ INFO     │ scanner │ Scanning NOM
+2026-02-17 19:59:15 │ INFO     │ scanner │ Scanning TRUTH
+2026-02-17 19:59:17 │ INFO     │ scanner │ Scanning 2Z
+2026-02-17 19:59:21 │ INFO     │ scanner │ Scanning EVAA
+2026-02-17 19:59:23 │ INFO     │ scanner │ Scanning LYN
+2026-02-17 19:59:26 │ INFO     │ scanner │ Scanning KGEN
+2026-02-17 19:59:28 │ INFO     │ scanner │ Scanning 4
+2026-02-17 19:59:31 │ INFO     │ scanner │ Scanning GIGGLE
+2026-02-17 19:59:35 │ INFO     │ scanner │ Scanning MON
+2026-02-17 19:59:37 │ INFO     │ scanner │ Scanning YB
+2026-02-17 19:59:41 │ INFO     │ scanner │ Scanning MET
+2026-02-17 19:59:45 │ INFO     │ scanner │ Scanning EUL
+2026-02-17 19:59:48 │ INFO     │ scanner │ Scanning ENSO
+2026-02-17 19:59:51 │ INFO     │ scanner │ Scanning CLO
+2026-02-17 19:59:54 │ INFO     │ scanner │ Scanning RECALL
+2026-02-17 19:59:57 │ INFO     │ scanner │ Scanning ZBT
+2026-02-17 20:00:00 │ INFO     │ scanner │ Scanning LAB
+2026-02-17 20:00:05 │ INFO     │ scanner │ Scanning RIVER
+2026-02-17 20:00:08 │ INFO     │ scanner │ Scanning 币安人生
+2026-02-17 20:00:12 │ INFO     │ scanner │ Scanning BLUAI
+2026-02-17 20:00:15 │ INFO     │ scanner │ Scanning TURTLE
+2026-02-17 20:00:19 │ INFO     │ scanner │ Scanning APR
+2026-02-17 20:00:23 │ INFO     │ scanner │ Scanning ON
+2026-02-17 20:00:26 │ INFO     │ scanner │ Scanning KITE
+2026-02-17 20:00:30 │ INFO     │ scanner │ Scanning AT
+2026-02-17 20:00:36 │ INFO     │ scanner │ Scanning CC
+2026-02-17 20:00:39 │ INFO     │ scanner │ Scanning MMT
+2026-02-17 20:00:44 │ INFO     │ scanner │ Scanning TRUST
+2026-02-17 20:00:47 │ INFO     │ scanner │ Scanning UAI
+2026-02-17 20:00:49 │ INFO     │ scanner │ Scanning FOLKS
+2026-02-17 20:00:52 │ INFO     │ scanner │ Scanning STABLE
+2026-02-17 20:00:55 │ INFO     │ scanner │ Scanning JCT
+2026-02-17 20:00:57 │ INFO     │ scanner │ Scanning ALLO
+2026-02-17 20:01:01 │ INFO     │ scanner │ Scanning CLANKER
+2026-02-17 20:01:04 │ INFO     │ scanner │ Scanning BEAT
+2026-02-17 20:01:06 │ INFO     │ scanner │ Scanning PIEVERSE
+2026-02-17 20:01:09 │ INFO     │ scanner │ Scanning SENT
+2026-02-17 20:01:12 │ INFO     │ scanner │ Scanning BOB
+2026-02-17 20:01:15 │ INFO     │ scanner │ Scanning IRYS
+2026-02-17 20:01:18 │ INFO     │ scanner │ Scanning RLS
+2026-02-17 20:01:20 │ INFO     │ scanner │ Scanning POWER
+2026-02-17 20:01:23 │ INFO     │ scanner │ Scanning WET
+2026-02-17 20:01:25 │ INFO     │ scanner │ Scanning NIGHT
+2026-02-17 20:01:28 │ INFO     │ scanner │ Scanning XAU
+2026-02-17 20:01:31 │ INFO     │ scanner │ Scanning US
+2026-02-17 20:01:34 │ INFO     │ scanner │ Scanning CYS
+2026-02-17 20:01:36 │ INFO     │ scanner │ Scanning RAVE
+2026-02-17 20:01:39 │ INFO     │ scanner │ Scanning ZKP
+2026-02-17 20:01:42 │ INFO     │ scanner │ Scanning GUA
+2026-02-17 20:01:45 │ INFO     │ scanner │ Scanning IR
+2026-02-17 20:01:48 │ INFO     │ scanner │ Scanning LIT
+2026-02-17 20:01:51 │ INFO     │ scanner │ Scanning BREV
+2026-02-17 20:01:55 │ INFO     │ scanner │ Scanning COLLECT
+2026-02-17 20:01:58 │ INFO     │ scanner │ Scanning MAGMA
+2026-02-17 20:02:00 │ INFO     │ scanner │ Scanning XAG
+2026-02-17 20:02:03 │ INFO     │ scanner │ Scanning ZAMA
+2026-02-17 20:02:06 │ INFO     │ scanner │ Scanning FOGO
+2026-02-17 20:02:09 │ INFO     │ scanner │ Scanning SPORTFUN
+2026-02-17 20:02:11 │ INFO     │ scanner │ Scanning AIA
+2026-02-17 20:02:14 │ INFO     │ scanner │ Scanning ACU
+2026-02-17 20:02:16 │ INFO     │ scanner │ Scanning 我踏马来了
+2026-02-17 20:02:19 │ INFO     │ scanner │ Scanning ELSA
+2026-02-17 20:02:21 │ INFO     │ scanner │ Scanning SKR
+2026-02-17 20:02:23 │ INFO     │ scanner │ Scanning SPACE
+2026-02-17 20:02:26 │ INFO     │ scanner │ Scanning FIGHT
+2026-02-17 20:02:28 │ INFO     │ scanner │ Scanning TSLA
+2026-02-17 20:02:31 │ INFO     │ scanner │ Scanning BIRB
+2026-02-17 20:02:33 │ INFO     │ scanner │ Scanning GWEI
+2026-02-17 20:02:35 │ INFO     │ scanner │ Scanning XPT
+2026-02-17 20:02:38 │ INFO     │ scanner │ Scanning XPD
+2026-02-17 20:02:40 │ INFO     │ scanner │ Scanning MEGA
+2026-02-17 20:02:45 │ INFO     │ scanner │ Scanning INX
+2026-02-17 20:02:47 │ INFO     │ scanner │ Scanning INTC
+2026-02-17 20:02:50 │ INFO     │ scanner │ Scanning HOOD
+2026-02-17 20:02:53 │ INFO     │ scanner │ Scanning TRIA
+2026-02-17 20:02:55 │ INFO     │ scanner │ Scanning MSTR
+2026-02-17 20:02:57 │ INFO     │ scanner │ Scanning AMZN
+2026-02-17 20:03:00 │ INFO     │ scanner │ Scanning CRCL
+2026-02-17 20:03:05 │ INFO     │ scanner │ Scanning COIN
+2026-02-17 20:03:07 │ INFO     │ scanner │ Scanning PLTR
+2026-02-17 20:03:09 │ INFO     │ scanner │ Scanning ESP
+2026-02-17 20:03:13 │ INFO     │ scanner │ Scanning AZTEC
+2026-02-17 20:03:15 │ INFO     │ scanner │ 
+Scan done: 38 signals, 0 errors
+2026-02-17 20:03:15 │ INFO     │ scanner │ Top 5:
+2026-02-17 20:03:15 │ INFO     │ scanner │   RPL           45.0 [MONITOR]
+2026-02-17 20:03:15 │ INFO     │ scanner │   MAGIC         44.7 [MONITOR]
+2026-02-17 20:03:15 │ INFO     │ scanner │   JTO           44.7 [MONITOR]
+2026-02-17 20:03:15 │ INFO     │ scanner │   BREV          43.8 [MONITOR]
+2026-02-17 20:03:15 │ INFO     │ scanner │   AXS           43.4 [MONITOR]
+2026-02-17 23:06:57 │ INFO     │ scanner │ [1/5] Connecting to exchanges...
+2026-02-17 23:06:58 │ WARNING  │ collector │   ✗ binance futures failed: binance {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-17 23:06:59 │ WARNING  │ collector │   ✗ bybit futures failed: bybit {"retCode":10002,"retMsg":"invalid request, please check your server timestamp or recv_window param: req_timestamp[1771351618629],server_timestamp[1771351739139],recv_window[5000]","result":{},"retExtInfo":{},"time":1771351739139}
+2026-02-17 23:07:00 │ WARNING  │ collector │   ✗ okx futures failed: okx GET https://www.okx.com/api/v5/asset/currencies
+2026-02-17 23:07:07 │ WARNING  │ collector │   ✗ bitget futures failed: bitget GET https://api.bitget.com/api/v2/spot/public/coins
+2026-02-17 23:07:08 │ WARNING  │ collector │   ✗ binance spot failed: binance {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-17 23:07:09 │ WARNING  │ collector │   ✗ bybit spot failed: bybit {"retCode":10002,"retMsg":"invalid request, please check your server timestamp or recv_window param: req_timestamp[1771351628808],server_timestamp[1771351749055],recv_window[5000]","result":{},"retExtInfo":{},"time":1771351749055}
+2026-02-17 23:07:10 │ WARNING  │ collector │   ✗ okx spot failed: okx GET https://www.okx.com/api/v5/asset/currencies
+2026-02-17 23:09:42 │ INFO     │ scanner │ [1/5] Connecting to exchanges...
+2026-02-17 23:09:52 │ INFO     │ collector │   ✓ binance futures connected (715 pairs)
+2026-02-17 23:09:57 │ INFO     │ collector │   ✓ bybit futures connected (641 pairs)
+2026-02-17 23:09:58 │ WARNING  │ collector │   ✗ okx futures failed: okx GET https://www.okx.com/api/v5/asset/currencies
+2026-02-17 23:10:30 │ INFO     │ collector │   ✓ bitget futures connected (622 pairs)
+2026-02-17 23:10:41 │ INFO     │ collector │   ✓ binance spot connected
+2026-02-17 23:10:54 │ INFO     │ collector │   ✓ bybit spot connected
+2026-02-17 23:10:55 │ WARNING  │ collector │   ✗ okx spot failed: okx GET https://www.okx.com/api/v5/asset/currencies
+2026-02-17 23:11:23 │ INFO     │ collector │   ✓ mexc spot connected
+2026-02-17 23:11:29 │ INFO     │ collector │   ✓ bitget spot connected
+2026-02-17 23:11:29 │ INFO     │ scanner │ [2/5] Initializing database...
+2026-02-17 23:11:29 │ DEBUG    │ database │ Database ready: data\pump_detector.db
+2026-02-17 23:11:29 │ INFO     │ scanner │ [3/5] Building universe...
+2026-02-17 23:11:29 │ INFO     │ universe │ Building token universe from exchange markets...
+2026-02-17 23:11:29 │ INFO     │ universe │   binance: 528 qualifying futures pairs
+2026-02-17 23:11:29 │ INFO     │ universe │   bybit: 853 qualifying futures pairs
+2026-02-17 23:11:29 │ INFO     │ universe │   bitget: 513 qualifying futures pairs
+2026-02-17 23:11:29 │ INFO     │ universe │ Universe built: 647 tokens on 1+ futures exchanges
+2026-02-17 23:11:29 │ INFO     │ scanner │ [4/5] Setting up signal + scoring engines...
+2026-02-17 23:11:29 │ INFO     │ scanner │ [5/5] Setting up alerts...
+2026-02-17 23:11:29 │ INFO     │ scanner │   ○ Telegram not configured — console-only alerts
+2026-02-17 23:11:29 │ INFO     │ scanner │ System ready.
+
+2026-02-17 23:11:29 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 23:11:29 │ INFO     │ scanner │ SCAN  2026-02-17 18:11:29 UTC   (647 tokens)
+2026-02-17 23:11:29 │ INFO     │ scanner │ ───────────────────────────────────────────────────────
+2026-02-17 23:11:29 │ INFO     │ scanner │ Scanning XMR
+2026-02-17 23:11:37 │ INFO     │ scanner │ Scanning DASH
+2026-02-17 23:11:42 │ INFO     │ scanner │ Scanning ZEC
+2026-02-17 23:11:50 │ INFO     │ scanner │ Scanning XTZ
+2026-02-17 23:11:57 │ INFO     │ scanner │ Scanning ONT
+2026-02-17 23:12:04 │ INFO     │ scanner │ Scanning IOTA
+2026-02-17 23:12:11 │ INFO     │ scanner │ Scanning BAT
+2026-02-17 23:12:21 │ INFO     │ scanner │ Scanning VET
+2026-02-17 23:12:27 │ INFO     │ scanner │ Scanning NEO
+2026-02-17 23:12:34 │ INFO     │ scanner │ Scanning QTUM
+2026-02-17 23:12:41 │ INFO     │ scanner │ Scanning IOST
+2026-02-17 23:12:48 │ INFO     │ scanner │ Scanning THETA
+2026-02-17 23:12:54 │ INFO     │ scanner │ Scanning ALGO
+2026-02-17 23:13:03 │ INFO     │ scanner │ Scanning ZIL
+2026-02-17 23:13:10 │ INFO     │ scanner │ Scanning KNC
+2026-02-17 23:13:18 │ INFO     │ scanner │ Scanning ZRX
+2026-02-17 23:13:26 │ INFO     │ scanner │ Scanning COMP
+2026-02-17 23:13:33 │ INFO     │ scanner │ Scanning KAVA
+2026-02-17 23:13:40 │ INFO     │ scanner │ Scanning BAND
+2026-02-17 23:13:47 │ INFO     │ scanner │ Scanning SNX
+2026-02-17 23:13:56 │ INFO     │ scanner │ Scanning CRV
+2026-02-17 23:14:03 │ INFO     │ scanner │ Scanning TRB
+2026-02-17 23:14:09 │ INFO     │ scanner │ Scanning RUNE
+2026-02-17 23:14:18 │ INFO     │ scanner │ Scanning SUSHI
